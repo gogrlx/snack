@@ -31,7 +31,8 @@ universal_binaries:
     replace: true
 
 archives:
-  - formats: tar.gz
+  - id: snack
+    formats: tar.gz
     allow_different_binary_count: true
     ids:
       - snack
@@ -51,7 +52,7 @@ nfpms:
     vendor: Adatomic, Inc.
 
 homebrew_casks:
-  - ids: [snack, snack-universal]
+  - ids: [snack]
     name: snack
     binaries:
       - snack
@@ -69,7 +70,6 @@ release:
     name: snack
   ids:
     - snack
-    - snack-universal
   draft: true
   prerelease: auto
 
